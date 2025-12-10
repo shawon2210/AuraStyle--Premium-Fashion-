@@ -1,0 +1,384 @@
+[
+  {
+    "id": "women",
+    "name": "Women",
+    "path": "/women",
+    "children": [
+      {
+        "id": "women-dresses",
+        "name": "Dresses",
+        "path": "/women/dresses",
+        "parent": "Women",
+        "saleCount": 3,
+        "itemCount": 4,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-001",
+          "aura-010",
+          "aura-039"
+        ],
+        "image": null
+      },
+      {
+        "id": "women-tops",
+        "name": "Tops",
+        "path": "/women/tops",
+        "parent": "Women",
+        "saleCount": 1,
+        "itemCount": 4,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-002",
+          "aura-006",
+          "aura-009"
+        ],
+        "image": null
+      },
+      {
+        "id": "women-bottoms",
+        "name": "Bottoms",
+        "path": "/women/bottoms",
+        "parent": "Women",
+        "saleCount": 2,
+        "itemCount": 4,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-003",
+          "aura-007",
+          "aura-025"
+        ],
+        "image": null
+      },
+      {
+        "id": "women-outerwear",
+        "name": "Outerwear",
+        "path": "/women/outerwear",
+        "parent": "Women",
+        "saleCount": 1,
+        "itemCount": 4,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-004",
+          "aura-024",
+          "aura-038"
+        ],
+        "image": null
+      },
+      {
+        "id": "women-activewear",
+        "name": "Activewear",
+        "path": "/women/activewear",
+        "parent": "Women",
+        "saleCount": 1,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-026"
+        ],
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "path": "/accessories",
+    "children": [
+      {
+        "id": "accessories-bags",
+        "name": "Bags",
+        "path": "/accessories/bags",
+        "parent": "Accessories",
+        "saleCount": 2,
+        "itemCount": 3,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-005",
+          "aura-023",
+          "aura-035"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-jewelry",
+        "name": "Jewelry",
+        "path": "/accessories/jewelry",
+        "parent": "Accessories",
+        "saleCount": 0,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-008",
+          "aura-030"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-sunglasses",
+        "name": "Sunglasses",
+        "path": "/accessories/sunglasses",
+        "parent": "Accessories",
+        "saleCount": 1,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-017"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-footwear",
+        "name": "Footwear",
+        "path": "/accessories/footwear",
+        "parent": "Accessories",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-018"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-belts",
+        "name": "Belts",
+        "path": "/accessories/belts",
+        "parent": "Accessories",
+        "saleCount": 1,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-032",
+          "aura-050"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-scarves",
+        "name": "Scarves",
+        "path": "/accessories/scarves",
+        "parent": "Accessories",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-036"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-socks",
+        "name": "Socks",
+        "path": "/accessories/socks",
+        "parent": "Accessories",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-040"
+        ],
+        "image": null
+      },
+      {
+        "id": "accessories-hats",
+        "name": "Hats",
+        "path": "/accessories/hats",
+        "parent": "Accessories",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-045"
+        ],
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "men",
+    "name": "Men",
+    "path": "/men",
+    "children": [
+      {
+        "id": "men-tops",
+        "name": "Tops",
+        "path": "/men/tops",
+        "parent": "Men",
+        "saleCount": 2,
+        "itemCount": 4,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-011",
+          "aura-028",
+          "aura-031"
+        ],
+        "image": null
+      },
+      {
+        "id": "men-activewear",
+        "name": "Activewear",
+        "path": "/men/activewear",
+        "parent": "Men",
+        "saleCount": 1,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-012",
+          "aura-043"
+        ],
+        "image": null
+      },
+      {
+        "id": "men-footwear",
+        "name": "Footwear",
+        "path": "/men/footwear",
+        "parent": "Men",
+        "saleCount": 2,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-013",
+          "aura-051"
+        ],
+        "image": null
+      },
+      {
+        "id": "men-bottoms",
+        "name": "Bottoms",
+        "path": "/men/bottoms",
+        "parent": "Men",
+        "saleCount": 0,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-014",
+          "aura-048"
+        ],
+        "image": null
+      },
+      {
+        "id": "men-outerwear",
+        "name": "Outerwear",
+        "path": "/men/outerwear",
+        "parent": "Men",
+        "saleCount": 2,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-037",
+          "aura-047"
+        ],
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "kids",
+    "name": "Kids",
+    "path": "/kids",
+    "children": [
+      {
+        "id": "kids-girls",
+        "name": "Girls",
+        "path": "/kids/girls",
+        "parent": "Kids",
+        "saleCount": 0,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-015",
+          "aura-049"
+        ],
+        "image": null
+      },
+      {
+        "id": "kids-baby",
+        "name": "Baby",
+        "path": "/kids/baby",
+        "parent": "Kids",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-016"
+        ],
+        "image": null
+      },
+      {
+        "id": "kids-boys",
+        "name": "Boys",
+        "path": "/kids/boys",
+        "parent": "Kids",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-029"
+        ],
+        "image": null
+      }
+    ]
+  },
+  {
+    "id": "sustainable-collection",
+    "name": "Sustainable Collection",
+    "path": "/sustainable collection",
+    "children": [
+      {
+        "id": "sustainable-collection-organic-cotton",
+        "name": "Organic Cotton",
+        "path": "/sustainable-collection/organic-cotton",
+        "parent": "Sustainable Collection",
+        "saleCount": 1,
+        "itemCount": 3,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-019",
+          "aura-034",
+          "aura-052"
+        ],
+        "image": null
+      },
+      {
+        "id": "sustainable-collection-recycled-denim",
+        "name": "Recycled Denim",
+        "path": "/sustainable-collection/recycled-denim",
+        "parent": "Sustainable Collection",
+        "saleCount": 2,
+        "itemCount": 2,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-020",
+          "aura-033"
+        ],
+        "image": null
+      },
+      {
+        "id": "sustainable-collection-upcycled-accessories",
+        "name": "Upcycled Accessories",
+        "path": "/sustainable-collection/upcycled-accessories",
+        "parent": "Sustainable Collection",
+        "saleCount": 0,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-021"
+        ],
+        "image": null
+      },
+      {
+        "id": "sustainable-collection-vegan-footwear",
+        "name": "Vegan Footwear",
+        "path": "/sustainable-collection/vegan-footwear",
+        "parent": "Sustainable Collection",
+        "saleCount": 1,
+        "itemCount": 1,
+        "isNew": false,
+        "featuredProducts": [
+          "aura-022"
+        ],
+        "image": null
+      }
+    ]
+  }
+]
