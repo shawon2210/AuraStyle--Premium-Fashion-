@@ -8,9 +8,17 @@ export default function Hero() {
   const [isLoaded, setIsLoaded] = useState(false)
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 })
   const heroRef = useRef<HTMLElement>(null)
+  const videoRef = useRef<HTMLVideoElement>(null)
 
   useEffect(() => {
     setIsLoaded(true)
+    
+    // Ensure video plays
+    if (videoRef.current) {
+      videoRef.current.play().catch((error) => {
+        console.log('Video autoplay failed:', error)
+      })
+    }
   }, [])
 
   const handleMouseMove = (e: React.MouseEvent) => {
@@ -104,19 +112,15 @@ export default function Hero() {
               {/* Neon glow effect */}
               <div className="absolute -inset-1 bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 rounded-2xl lg:rounded-3xl blur-xl opacity-75 group-hover:opacity-100 transition-opacity duration-500 animate-pulse" style={{ animationDuration: '3s' }} />
               <div className="relative rounded-2xl lg:rounded-3xl overflow-hidden shadow-2xl border-2 lg:border-4 border-white/20 backdrop-blur-sm bg-black/50 group">
-                <div className="aspect-video relative overflow-hidden bg-gray-900">
-                  <video
-                    className="w-full h-full object-cover object-center"
-                    playsInline
-                    muted
-                    loop
-                    autoPlay
-                    controls
-                  >
-                    <source src="https://videos.pexels.com/video-files/3917743/3917743-hd_1920_1080_25fps.mp4" type="video/mp4" />
-                    <source src="https://videos.pexels.com/video-files/3917743/3917743-sd_640_360_25fps.mp4" type="video/mp4" />
-                    Your browser does not support the video tag.
-                  </video>
+                <div className="aspect-video relative overflow-hidden bg-black">
+                  <iframe
+                    className="w-full h-full"
+                    src="https://player.vimeo.com/video/917743867?autoplay=1&loop=1&autopause=0&muted=1&background=1"
+                    frameBorder="0"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowFullScreen
+                    title="Fashion Designer Clothes"
+                  ></iframe>
                   <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
                   <div className="absolute top-3 left-3 lg:top-4 lg:left-4 flex items-center gap-2 bg-red-600 text-white px-3 py-1.5 rounded-full shadow-md z-10">
                     <span className="w-2 h-2 rounded-full bg-white animate-pulse" />
