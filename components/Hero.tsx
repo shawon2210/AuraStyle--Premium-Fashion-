@@ -1,8 +1,9 @@
 'use client'
 
-import { useEffect, useState, useRef } from 'react'
+import React, { useEffect, useState, useRef } from 'react'
 import Link from 'next/link'
 import { ArrowRight, Sparkles, ChevronDown, Star, Gift, Leaf } from 'lucide-react'
+import HeroCTAButton from './HeroCTAButton'
 
 export default function Hero() {
   const [isLoaded, setIsLoaded] = useState(false)
@@ -184,6 +185,11 @@ export default function Hero() {
                 <span className="drop-shadow-lg">View Collections</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
+            </div>
+
+            {/* Custom animated CTA (Hero) */}
+            <div className="mt-2">
+              <HeroCTAButton />
             </div>
 
             {/* Trust indicators with micro-animations */}
