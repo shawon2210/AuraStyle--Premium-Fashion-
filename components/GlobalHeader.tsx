@@ -252,11 +252,7 @@ export default function GlobalHeader() {
               </Link>
               
               <ThemeToggle />
-              {/* Compact CTA in header */}
-              <div className="hidden md:block ml-2">
-                {/* @ts-ignore */}
-                <HeroCTAButton compact />
-              </div>
+              {/* Compact CTA removed from header — CTA lives inside hero now */}
 
               <Link href="/cart" className="relative p-2.5 rounded-xl text-white bg-gradient-to-r from-indigo-600 to-purple-600 border border-purple-200/60 dark:border-purple-800/60 hover:from-indigo-700 hover:to-purple-700 shadow-lg hover:shadow-2xl hover:-translate-y-0.5 transition-all duration-300 active:scale-95 group overflow-hidden" aria-label="Shopping cart">
                 <div className="absolute inset-0 bg-gradient-to-r from-purple-600 to-pink-600 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>

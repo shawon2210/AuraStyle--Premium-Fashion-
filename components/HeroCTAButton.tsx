@@ -1,27 +1,58 @@
-import React from 'react'
+import React from 'react';
 
 type Props = {
   compact?: boolean
 }
 
-export default function HeroCTAButton({ compact = false }: Props) {
-  const base = compact ? 'px-4 py-2 text-sm' : 'px-10 py-3'
-  const wrapperClasses = `${base} bg-gradient-to-r from-red-500 to-orange-500 rounded-full shadow-xl group-hover:shadow-2xl group-hover:shadow-red-600 shadow-red-600 uppercase font-serif tracking-widest relative overflow-hidden group text-transparent cursor-pointer z-10`;
-  const afterStyle = "absolute rounded-full bg-red-200 h-[85%] w-[95%] left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2";
+const HeroCTAButton = ({ compact = false }: Props) => {
+  const reflectStyle = { WebkitBoxReflect: 'below 0px linear-gradient(to bottom, rgba(0,0,0,0.0), rgba(0,0,0,0.4))' };
+
+  // Reduced default sizing for a sleeker, professional CTA
+  const sizes = compact
+    ? 'px-3 py-2 text-sm min-w-[110px] min-h-[44px]'
+    : 'px-4 sm:px-6 md:px-8 lg:px-10 py-2 sm:py-3 md:py-3 text-sm sm:text-base md:text-lg min-w-[140px] sm:min-w-[180px] md:min-w-[220px] min-h-[48px] sm:min-h-[56px] md:min-h-[64px]';
+
+  const baseButton = [
+    'inline-flex',
+    'items-center',
+    'justify-center',
+    'mx-auto',
+    'bg-gradient-to-r from-red-500 to-orange-500',
+    'rounded-full',
+    'shadow-xl',
+    'group-hover:shadow-2xl',
+    'group-hover:shadow-red-600',
+    'shadow-red-600',
+    'uppercase',
+    'font-serif',
+    'tracking-widest',
+    'relative',
+    'overflow-hidden',
+    'group',
+    'text-transparent',
+    'cursor-pointer',
+    'z-10',
+    'hover:saturate-[1.15]',
+    'active:saturate-[1.4]',
+  ].join(' ');
+
+  const afterStyles = 'after:absolute after:rounded-full after:bg-red-200 after:h-[85%] after:w-[95%] after:left-1/2 after:top-1/2 after:-translate-x-1/2 after:-translate-y-1/2';
+
+  const overlayBase = 'absolute inset-0 z-40 transition-all duration-300 tracking-widest flex items-center justify-center pointer-events-none';
+  const primaryGradient = 'bg-clip-text text-transparent bg-gradient-to-r from-orange-400 to-pink-600';
+  const secondaryGradient = 'bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-pink-700';
 
   return (
-    <button
-      style={{ WebkitBoxReflect: 'below 0px linear-gradient(to bottom, rgba(0,0,0,0.0), rgba(0,0,0,0.4))' }}
-      className={`${wrapperClasses} hover:saturate-[1.15] active:saturate-[1.4]`}
-      aria-label="AuraStyle CTA"
-    >
-      {!compact && 'Button'}
+    <button style={reflectStyle} className={`${sizes} ${baseButton} ${afterStyles}`} aria-label="AuraStyle CTA">
+      {!compact && <span className="sr-only">AuraStyle CTA</span>}
 
-      <p className="absolute z-40 font-semibold bg-gradient-to-r from-red-500 to-orange-500 bg-clip-text text-transparent top-1/2 left-1/2 -translate-x-1/2 group-hover:-translate-y-full h-full w-full transition-all duration-300 -translate-y-[30%] tracking-widest">
+      {/* Default: show WELCOME. On hover WELCOME moves up and AuraStyle slides into center */}
+      <p className={`${overlayBase} font-semibold translate-y-0 group-hover:-translate-y-full ${primaryGradient} text-xs sm:text-sm md:text-base lg:text-lg`}>
         WELCOME
       </p>
-      <p className="absolute z-40 top-1/2 left-1/2 bg-gradient-to-r from-red-700 to-orange-700 bg-clip-text text-transparent -translate-x-1/2 translate-y-full h-full w-full transition-all duration-300 group-hover:-translate-y-[40%] tracking-widest font-extrabold">
-        AuraStyleFashion
+
+      <p className={`${overlayBase} font-extrabold translate-y-full group-hover:translate-y-0 ${secondaryGradient} text-sm sm:text-base md:text-lg lg:text-xl`}>
+        AuraStyle
       </p>
 
       <svg className="absolute w-full h-full scale-x-125 rotate-180 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 group-hover:animate-none animate-pulse group-hover:-translate-y-[45%] transition-all duration-300" viewBox="0 0 2400 800" xmlnsXlink="http://www.w3.org/1999/xlink" version="1.1" xmlns="http://www.w3.org/2000/svg">
@@ -48,4 +79,5 @@ export default function HeroCTAButton({ compact = false }: Props) {
   )
 }
 
-export default Button
+export default HeroCTAButton;
+

@@ -147,11 +147,9 @@ export default function Hero() {
 
           {/* Right Content */}
           <div className={`max-w-3xl transition-all duration-1000 ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
-            {/* Badge with shine effect */}
-            <div className="relative inline-flex items-center gap-2 bg-gradient-to-r from-cyan-500 via-purple-500 to-pink-500 text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full mb-6 shadow-[0_0_30px_rgba(168,85,247,0.6)] hover:shadow-[0_0_40px_rgba(168,85,247,0.8)] transition-all duration-300 hover:scale-105 border border-white/30">
-              <Sparkles className="w-4 h-4 animate-pulse" />
-              <span className="drop-shadow-lg">New Collection 2025</span>
-              <div className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/30 to-white/0 translate-x-[-200%] animate-shimmer rounded-full" />
+            {/* CTA Button in place of badge */}
+            <div className="mb-6">
+              <HeroCTAButton />
             </div>
 
             {/* Headline with stagger animation */}
@@ -185,11 +183,6 @@ export default function Hero() {
                 <span className="drop-shadow-lg">View Collections</span>
                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
               </Link>
-            </div>
-
-            {/* Custom animated CTA (Hero) */}
-            <div className="mt-2">
-              <HeroCTAButton />
             </div>
 
             {/* Trust indicators with micro-animations */}
